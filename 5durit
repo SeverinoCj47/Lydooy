@@ -1,0 +1,18 @@
+//profile-title: base64:{NEW_BASE64}
+//profile-update-interval: {UPDATE_INTERVAL}
+//subscription-userinfo: upload={UPLOAD}; download={DOWNLOAD}; total={TOTAL}; expire={EXPIRE_TIMESTAMP}
+//support-url: {SUPPORT_URL}
+//profile-web-page-url: {PROFILE_WEB_PAGE_URL}
+
+warp://p1@{IP1}:{PORT1}?ifp={IFP1}&ifps={IFPS1}&ifpd={IFPD1}&ifpm={IFPM1}#{NOTE1}&&detour=warp://p2@{IP2}:{PORT2}#{NOTE2}
+warp://p1@auto?ifpm={IFPM_AUTO}#{NOTE_AUTO}&&detour=warp://p2@auto#{NOTE_AUTO_DETOUR}
+
+#warp://p1@{IP1_ALT}?ifp={IFP_ALT}#{NOTE_ALT}&&detour=warp://p2@{IP2_ALT}ifp={IFP_ALT}#{NOTE2_ALT}
+
+#warp://auto?ifp={IFP_A1}&ifps={IFPS_A1}&ifpd={IFPD_A1}#{LABEL_A1}
+#warp://auto?ifp={IFP_A2}&ifps={IFPS_A2}&ifpd={IFPD_A2}#{LABEL_A2}
+#warp://auto?ifp={IFP_A3}&ifps={IFPS_A3}&ifpd={IFPD_A3}#{LABEL_A3}
+
+#warp://auto?ifp={IFP_B1}&ifps={IFPS_B1}&ifpd={IFPD_B1}#{LABEL_B1}
+#warp://auto?ifp={IFP_B2}&ifps={IFPS_B2}&ifpd={IFPD_B2}#{LABEL_B2}
+#warp://auto?ifp={IFP_B3}&ifps={IFPS_B3}&ifpd={IFPD_B3}#{LABEL_B3}
